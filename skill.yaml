@@ -1,0 +1,5 @@
+name: "web_routes"
+title: "Web Routes: X, GitHub, Browser Pages"
+description: "Read X posts/threads/articles, research public GitHub repositories, and search/fetch web pages using only routes that need no login session and no API key: FxTwitter, X syndication (x_thread approach), yt-dlp, DeepWiki MCP, built-in search/fetch/live browser, and Parallel MCP as a second search route. Includes measured quirks, fallbacks, and what cannot be done without a session."
+category: "Work and knowledge"
+include_in_prompt: false
